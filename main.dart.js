@@ -35969,6 +35969,7 @@ if(new A.hL(s,a.b,a.$ti.h("hL<1>")).q())return s.gM(s)
 return null},
 bvn(a){var s,r,q
 if(a==="/guardian")return null
+if(a==="/admin")return null
 if(a==="/meetings/new")return B.rC
 s=B.d.ca(a,"/meetings/")
 if(s&&B.d.hF(a,"/staff"))return B.iG
