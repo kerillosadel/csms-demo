@@ -1,11 +1,11 @@
 {
-    "name": "تطبيق خدمات الكنيسة — معاينة",
-    "short_name": "CSMS",
+    "name": "csms",
+    "short_name": "csms",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "نسخة معاينة بلا بيانات",
+    "description": "A new Flutter project.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

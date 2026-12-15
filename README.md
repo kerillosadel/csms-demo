@@ -1,1 +1,6 @@
-Preview build of the CSMS app (Flutter web, preview mode): UI only, no data and no source code.
+# CSMS — نسخة معاينة
+
+بناء ويب من تطبيق CSMS (Flutter web) في وضع المعاينة: الشاشات والتنقل وحراسة الصلاحيات،
+ببيانات توضيحية وبلا قاعدة بيانات. لا يُحفظ أي تغيير.
+
+المصدر: https://github.com/kerillosadel/csms
